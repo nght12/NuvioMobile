@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">✦ نـيـفـو ✦</string>
+    <string name="home_title">✦ الـرئـيـسـيـة ✦</string>
+    <string name="search_hint">ابحث عن فيلم، مسلسل، أو حلقة…</string>
+    <string name="story_label">✦ الـقـصـة ✦</string>
+    <string name="episodes_label">✦ الـحـلـقـات ✦</string>
+    <string name="trailer_label">✦ الإعـلان الـتـشـويـقـي ✦</string>
+    <string name="subtitles_ar">الترجمة العربية</string>
+    <string name="no_arabic_data">لا يتوفر وصف عربي مباشر؛ جاري الاعتماد على المصدر المتاح</string>
+</resources>
